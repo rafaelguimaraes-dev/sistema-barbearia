@@ -54,5 +54,5 @@ Também dá para abrir o projeto em uma IDE (NetBeans, IntelliJ) e executar a cl
 
 ## Equipe
 
-- [@Rafael-Ufvjm](https://github.com/Rafael-Ufvjm)
+- [@rafaelguimaraes-dev](https://github.com/rafaelguimaraes-dev)
 - [@marcioajribeiro](https://github.com/marcioajribeiro)
